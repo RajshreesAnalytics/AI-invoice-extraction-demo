@@ -1,0 +1,218 @@
+[
+  {
+    "invoice_id": "inv1",
+    "invoice_number": "01234",
+    "type": "Invoice",
+    "date": "2030-02-11",
+    "due_date": "2030-03-11",
+    "vendor": {
+      "name": "Adeline Palmerston",
+      "address": ""
+    },
+    "bill_to": {
+      "name": "Richard Sanchez",
+      "company": "Thynk Unlimited",
+      "address": "123 Anywhere St., Any City"
+    },
+    "payment_details": {
+      "bank_name": "Borcele Bank",
+      "account_name": "Adeline Palmerston",
+      "account_number": "0123 4567 8901"
+    },
+    "line_items": [
+      {
+        "description": "Brand consultation",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      },
+      {
+        "description": "logo design",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      },
+      {
+        "description": "Website design",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      },
+      {
+        "description": "Social media templates",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      },
+      {
+        "description": "Brand photography",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      },
+      {
+        "description": "Brand guide",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      }
+    ],
+    "subtotal": 400.0,
+    "tax_rate_percent": 10.0,
+    "tax_amount": 40.0,
+    "total": 440.0,
+    "notes": "",
+    "discrepancies": "Subtotal is listed as $400.00, but the sum of the 6 line items is $600.00. Tax is 10% ($40) and Total is $440, matching the printed subtotal of $400 rather than the actual line item sum."
+  },
+  {
+    "invoice_id": "inv2",
+    "invoice_number": "US-001",
+    "type": "Invoice",
+    "date": "2019-02-11",
+    "due_date": "2019-02-26",
+    "po_number": "2312/2019",
+    "vendor": {
+      "name": "East Repair Inc.",
+      "address": "1912 Harvest Lane, New York, NY 12210"
+    },
+    "bill_to": {
+      "name": "John Smith",
+      "company": "",
+      "address": "2 Court Square, New York, NY 12210"
+    },
+    "ship_to": {
+      "name": "John Smith",
+      "address": "3787 Pineview Drive, Cambridge, MA 12210"
+    },
+    "payment_details": {
+      "terms": "Payment is due within 15 days. Please make checks payable to: East Repair Inc."
+    },
+    "line_items": [
+      {
+        "description": "Front and rear brake cables",
+        "unit_price": 100.0,
+        "qty": 1,
+        "total": 100.0
+      },
+      {
+        "description": "New set of pedal arms",
+        "unit_price": 15.0,
+        "qty": 2,
+        "total": 30.0
+      },
+      {
+        "description": "Labor 3hrs",
+        "unit_price": 5.0,
+        "qty": 3,
+        "total": 15.0
+      }
+    ],
+    "subtotal": 145.0,
+    "tax_rate_percent": 6.25,
+    "tax_amount": 9.06,
+    "total": 154.06,
+    "notes": "",
+    "discrepancies": ""
+  },
+  {
+    "invoice_id": "inv3",
+    "invoice_number": "P.O. # 123456789",
+    "type": "Commercial Invoice",
+    "date": "2023-11-23",
+    "due_date": "2023-11-30",
+    "po_number": "123456789",
+    "vendor": {
+      "name": "A Company With A Clever Name",
+      "email": "mcornejo@accusoft.com",
+      "address": "1234 An Address St., Tampa FL",
+      "logo": "docubee"
+    },
+    "bill_to": {
+      "name": "John Smith",
+      "email": "mcornejo@accusoft.com",
+      "address": "1234 Another Rd., Tampa FL"
+    },
+    "payment_details": {
+      "terms": "Payment upon delivery"
+    },
+    "line_items": [
+      {
+        "description": "Nails",
+        "unit_price": 0.01,
+        "qty": 1000,
+        "total": 10.0
+      },
+      {
+        "description": "Caulk",
+        "unit_price": 1.25,
+        "qty": 5,
+        "total": 6.25
+      },
+      {
+        "description": "Frame",
+        "unit_price": 12.00,
+        "qty": 2,
+        "total": 24.0
+      }
+    ],
+    "subtotal": 40.25,
+    "tax_rate_percent": null,
+    "tax_amount": 2.05,
+    "total": 42.30,
+    "notes": "Agreed and Accepted: John Smith (Title: John Smith, Date: November 23, 2023)",
+    "discrepancies": ""
+  },
+  {
+    "invoice_id": "inv4",
+    "invoice_number": "[123456]",
+    "type": "Invoice",
+    "date": "2019-12-09",
+    "due_date": "2020-01-08",
+    "customer_id": "[123]",
+    "vendor": {
+      "name": "Company Name",
+      "address": "[Street Address], [City, ST ZIP]",
+      "phone": "[000-000-0000]",
+      "fax": "[000-000-0000]",
+      "website": "somedomain.com"
+    },
+    "bill_to": {
+      "name": "[Name]",
+      "company": "[Company Name]",
+      "address": "[Street Address], [City, ST ZIP], [Phone]"
+    },
+    "payment_details": {
+      "terms": "Total payment due in 30 days. Please include the invoice number on your check. Make checks payable to [Your Company Name]"
+    },
+    "line_items": [
+      {
+        "description": "[Service Fee]",
+        "unit_price": null,
+        "qty": null,
+        "taxed": false,
+        "total": 230.0
+      },
+      {
+        "description": "[Labor: 5 hours at $75/hr]",
+        "unit_price": 75.0,
+        "qty": 5,
+        "taxed": false,
+        "total": 375.0
+      },
+      {
+        "description": "[Parts]",
+        "unit_price": null,
+        "qty": null,
+        "taxed": true,
+        "total": 345.0
+      }
+    ],
+    "subtotal": 950.0,
+    "taxable_amount": 345.0,
+    "tax_rate_percent": 6.25,
+    "tax_amount": 21.56,
+    "total": 971.56,
+    "notes": "Template invoice containing placeholders",
+    "discrepancies": ""
+  }
+]
